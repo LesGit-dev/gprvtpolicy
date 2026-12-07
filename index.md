@@ -1,6 +1,6 @@
 # Sonic Gallery privacy policy
 
-Last updated 17 November 2026. This policy applies to Sonic Gallery 1.0.51 and later.
+Last updated 7 December 2026. This policy applies to Sonic Gallery 1.0.52 and later.
 
 Sonic Gallery is a music player for the audio already on your Android device.
 It has no account, no server and no analytics. The one thing it asks of
@@ -29,6 +29,15 @@ title, artist, album and length, and names itself "SonicGallery". It sends
 nothing about you, and nothing when you do not open Lyrics. It never sends
 the name of a voice note or recording. LRCLIB, like any website, sees the
 internet address the request comes from; its own terms apply to that.
+
+## Ratings
+
+After some days of use, the app may ask Google Play to show its rating box,
+at most once in 120 days. Rate Sonic Gallery in the menu opens the app's
+Play Store page. Google Play shows the box and keeps any rating you give,
+under Google's own terms. The app does not see your rating and sends
+nothing. To decide when to ask, it keeps a count of app opens and the date
+of the first open and of the last ask, on your device only.
 
 ## Permissions
 
