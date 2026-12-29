@@ -1,6 +1,6 @@
 # Sonic Gallery privacy policy
 
-Last updated 7 December 2026. This policy applies to Sonic Gallery 1.0.52 and later.
+Last updated 29 December 2026. This policy applies to Sonic Gallery 1.0.53 and later.
 
 Sonic Gallery is a music player for the audio already on your Android device.
 It has no account, no server and no analytics. The one thing it asks of
@@ -10,7 +10,8 @@ another service is a song's lyrics, when you open them (see Lyrics below).
 
 The app keeps your playlists, favourites, settings (theme, equaliser,
 crossfade, recent searches), where you left off in the last track, and a list
-of the audio files found on your device. All of this stays in the app's
+of the audio files found on your device. If you turn on Even loudness, it
+also keeps how loud each song you play is. All of this stays in the app's
 private storage on the device, which no other app can read. None of it is
 sent anywhere. It is left out of cloud backup. A direct phone-to-phone
 transfer carries it across.
